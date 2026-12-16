@@ -1,0 +1,23 @@
+{
+ "run_utc": "2026-12-16T14:24:55.730341+00:00",
+ "base": "https://api.perpetuals.polymarket.com",
+ "start": "2026-05-05",
+ "datasets": [
+  "klines",
+  "book_depth",
+  "funding",
+  "book_sample"
+ ],
+ "kline_interval": "5m",
+ "depth_interval": "5m",
+ "instruments": 88,
+ "jobs": 1496,
+ "ok": 352,
+ "skip": 1144,
+ "error": 0,
+ "requests": 1308,
+ "files_written": 352,
+ "rows_written": 556372,
+ "errors": [],
+ "error_count": 0
+}
